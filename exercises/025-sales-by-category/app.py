@@ -1,0 +1,24 @@
+orders = [
+    {
+        "id": 1,
+        "customer": "Ana",
+        "items": [
+            {"name": "Notebook", "category": "office", "price": 4, "quantity": 3},
+            {"name": "Apple", "category": "food", "price": 1, "quantity": 6},
+        ],
+    },
+    {
+        "id": 2,
+        "customer": "Luis",
+        "items": [{"name": "Pen", "category": "office", "price": 2, "quantity": 5}],
+    },
+]
+
+
+def sales_by_category(orders):
+    totals = {}
+    # Your code here
+    return totals
+
+
+print(sales_by_category(orders))

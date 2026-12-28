@@ -1,24 +1,31 @@
-# `000` Bienvenido a Master Python: Strings y colecciones
+# `000` Te damos la bienvenida a Master Python: Colecciones y datos anidados
 
 ¡Nos entusiasma mucho tenerte aquí! 🎉
 
-En este LearnPack vas a escribir funciones que reciben texto o colecciones (listas, tuplas, diccionarios y sets), las transforman y **retornan** un nuevo resultado.
+En este LearnPack vas a resolver pequeños problemas con datos y elegir la colección adecuada para cada uno.
 
 ## ¿Qué vas a practicar?
 
-- **Ejercicios:** `001-020`
-- **Enfoque:** métodos de strings, `split()` / `join()`, listas, tuplas, diccionarios, sets, `*args`, list comprehensions, listas anidadas, interpretar texto y ordenar con `sorted()` y `key`
-- **Dificultad:** principiante a intermedio
+| Ejercicios | Qué practicas |
+| ---------- | ------------- |
+| `001-004` | Posiciones, slices y cambios en listas |
+| `005-007` | Cuadrículas: listas de listas |
+| `008-009` | Dos nombres para la misma lista, y cómo copiarla |
+| `010-011` | Retornar y desempaquetar tuplas |
+| `012-013` | Sets: comparar grupos y quitar repetidos |
+| `014-019` | Diccionarios: contar, agrupar, unir y consultar |
+| `020-022` | Comprehensions de listas y diccionarios |
+| `023-025` | Datos anidados: listas de diccionarios y diccionarios dentro de otros |
 
 ## Cómo trabajar cada ejercicio
 
 1. Lee las instrucciones.
-2. Escribe tu solución en `app.py`.
-3. Haz clic en **Run** para ver lo que imprime tu código.
+2. Haz clic en **Run** para ver qué hace el código inicial. Algunos programas tienen un error a propósito.
+3. Escribe tu solución en `app.py`.
 4. Haz clic en **Test** y repite hasta que pasen todos los tests.
 
-## ¿Dónde encaja este LearnPack?
+> **Ejercicio `021`:** el programa inicial ya imprime el resultado correcto. Los tests también comprueban que usas un comprehension.
 
-Este es el paso **5 de 6** de la ruta de práctica de Python. Si aún no has hecho [Master Python: Funciones y números](https://github.com/4GeeksAcademy/master-python-functions-exercises/blob/main/README.es.md), te recomendamos empezar por ahí. Cuando termines, continúa con [Master Python: Clases y POO](https://github.com/4GeeksAcademy/master-python-classes-exercises/blob/main/README.es.md).
+Escribe tú el código. Puedes usar la IA para hacer consultas y para avanzar cuando te atasques, pero no le pidas que escriba el código por ti. Solo necesitas lo que ya aprendiste: variables, condicionales, bucles, funciones, listas, tuplas, sets y diccionarios.
 
 Haz clic en **Next →** en la esquina superior derecha cuando quieras empezar.
