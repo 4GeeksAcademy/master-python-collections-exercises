@@ -1,6 +1,6 @@
 # `003` Merge Two Lists
 
-Two groups of friends are going to the same trip, and you need only one list of travelers.
+Two groups of friends are going on the same trip, and you need only one list of travelers.
 
 ## 📝 Instructions:
 
